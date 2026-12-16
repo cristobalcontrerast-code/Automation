@@ -1,4 +1,4 @@
-# Web · Automation
+# Web · Highspeed
 
 Landing estática (HTML + CSS + JS, sin build).
 
